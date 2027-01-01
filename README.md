@@ -33,6 +33,14 @@
   </picture></a>
 </p>
 
+<p align="center">
+  <a href="mailto:weikxs.dev@gmail.com">weikxs.dev@gmail.com</a> ·
+  <a href="https://x.com/Weikxs">X @Weikxs</a> ·
+  <a href="https://bsky.app/profile/weikxs.bsky.social">Bluesky @weikxs.bsky.social</a> ·
+  <a href="https://www.reddit.com/user/weikxs">Reddit u/weikxs</a> ·
+  Discord <code>weikxs</code>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
