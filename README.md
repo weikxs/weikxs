@@ -37,8 +37,7 @@
   <a href="mailto:weikxs.dev@gmail.com">weikxs.dev@gmail.com</a> ·
   <a href="https://x.com/Weikxs">X @Weikxs</a> ·
   <a href="https://bsky.app/profile/weikxs.bsky.social">Bluesky @weikxs.bsky.social</a> ·
-  <a href="https://www.reddit.com/user/weikxs">Reddit u/weikxs</a> ·
-  Discord <code>weikxs</code>
+  <a href="https://www.reddit.com/user/weikxs">Reddit u/weikxs</a>
 </p>
 
 <picture>
